@@ -1,6 +1,6 @@
 const MQTT_CONFIG = {
   brokerUrl: 'wss://broker.hivemq.com:8884/mqtt',
-  topic: 'iot/smartbin/status/kelompokiot6',
+  topic: 'iot/smartbin/status/kelompokiot5',
   clientId: 'WebDashboard-' + Math.random().toString(16).substring(2, 10)
 };
 
